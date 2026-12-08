@@ -1,0 +1,4 @@
+model,MAE,RMSE,sMAPE,CV_MAE
+Naive (same day last week),9.259,12.387,18.685,
+Ridge,7.194,9.383,15.278,6.69
+RandomForest,6.472,8.507,13.405,6.328
