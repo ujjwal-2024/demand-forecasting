@@ -4,6 +4,8 @@ An end-to-end machine learning project that forecasts product demand, compares m
 time-aware validation, predicts stock shortages, and serves everything through a REST API and
 an interactive dashboard. Built with free tools only.
 
+🔗 **Live demo:** [Open the dashboard](https://demand-forecasting-cyfxlyrvvnkruzqocg2xks.streamlit.app/)
+
 ## Features
 - Data cleaning and leak-free feature engineering (calendar, lag and rolling features)
 - Model comparison: naive baseline vs Ridge vs Random Forest vs XGBoost (MAE, RMSE, sMAPE)
