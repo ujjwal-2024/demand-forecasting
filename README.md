@@ -6,6 +6,20 @@ an interactive dashboard. Built with free tools only.
 
 🔗 **Live demo:** [Open the dashboard](https://demand-forecasting-cyfxlyrvvnkruzqocg2xks.streamlit.app/)
 
+## Screenshots
+
+### Sales trends
+![Sales trends](screenshots/sales-trends.png)
+
+### Model comparison
+![Model comparison](screenshots/model-comparison.png)
+
+### Forecast
+![Forecast](screenshots/forecast.png)
+
+### Shortage alerts
+![Shortage alerts](screenshots/shortage-alerts.png)
+
 ## Features
 - Data cleaning and leak-free feature engineering (calendar, lag and rolling features)
 - Model comparison: naive baseline vs Ridge vs Random Forest vs XGBoost (MAE, RMSE, sMAPE)
