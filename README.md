@@ -59,3 +59,6 @@ See `models/metrics.csv` after training. Models are judged against a naive "same
 ## Limitations / next steps
 Recursive multi-step forecasts accumulate error; add promotions/holidays/price features,
 hyperparameter tuning (Optuna), SHAP explanations, and lead-time uncertainty in safety stock.
+
+
+> **Data:** Kaggle *Store Item Demand Forecasting Challenge* (3 stores x 10 items). The dataset has no inventory data, so current stock and supplier lead times are simulated.
